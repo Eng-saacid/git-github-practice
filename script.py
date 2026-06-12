@@ -1,0 +1,5 @@
+def greet(name):
+    print(f"Hello, {name}! This is a Git practice script.")
+
+if __name__ == "__main__":
+    greet("Saacid")
