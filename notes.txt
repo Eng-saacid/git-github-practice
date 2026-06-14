@@ -6,3 +6,4 @@ Practice notes for Git basics.
 - git branch
 - git checkout
 - git push
+note line 12
