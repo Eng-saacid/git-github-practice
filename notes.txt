@@ -7,3 +7,4 @@ Practice notes for Git basics.
 - git checkout
 - git push
 note line 12
+note line 23
