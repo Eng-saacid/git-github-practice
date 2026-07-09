@@ -7,3 +7,4 @@
 - Minor update 41
 - Minor update 52
 - Minor update 63
+- Minor update 74
